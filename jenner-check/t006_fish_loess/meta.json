@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_fish_loess",
+  "source_file": "assumptions/SAScodeAssumptions-fish.sas",
+  "source_blob_sha": "5346ca57bcd5f9c9a436bb68185b6e14cf2f3834",
+  "source_commit": "9852f4e68c8967bb60c436bada9c225ccbec3cbe",
+  "notes": "PROC LOESS (the fish script's non-parametric alternative to linear regression) verbatim; sashelp.fish substituted with a small inline sample built to sashelp.fish's own documented schema (Species Weight Length1 Length2 Length3 Height Width) because the hosted Jenner sashelp library does not currently ship sashelp.fish (filed upstream as a compatibility gap). Script logic and options unmodified."
+}

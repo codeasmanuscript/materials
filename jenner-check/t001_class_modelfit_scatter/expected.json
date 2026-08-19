@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T06:17:29Z",
+  "_captured_run_id": "r_ea1df3dcb5e64bf8a505a4458fab167a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC CONTENTS data=sashelp.class",
+    "NOTE: PROC CONTENTS completed: 19 observations, 5 variables",
+    "NOTE: PROC SGPLOT data=sashelp.class",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

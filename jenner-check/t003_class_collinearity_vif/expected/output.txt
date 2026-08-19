@@ -1,0 +1,22 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       453.27123    226.63562    395.86    <.0001
+Error                  16         9.16035      0.57252                    
+Corrected Total        18       462.43158                                 
+
+Root MSE           0.75665    R-Square            0.9802
+Dependent Mean      61.32105    Adj R-Sq            0.9777
+Coeff Var          1.23392
+
+                                               Parameter Estimates                                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+---------  ----------------  --------  --------  --------------  --------  --------  ---------  ------------------
+Intercept  Intercept                1  37.97936         2.91930     13.01    <.0001          .                   .
+WEIGHT     Weight in pounds         1   0.19323         0.02504      7.72    <.0001    0.09269            10.78889
+AGE        Age in years             1   0.34638         0.39041      0.89    0.3881    0.09269            10.78889
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T06:17:29Z",
+  "_captured_run_id": "r_eb7ffa43630f43a380e3dd19f9cb73ef",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC GPLOT data=sashelp.class",
+    "NOTE: ODS plot written: gplot_basic.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

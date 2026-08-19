@@ -1,0 +1,21 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.class
+Observations:  19
+Variables:     5
+Label:         Student measurement data
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ----------------
+  1  AGE        Num      8          Age in years
+  2  HEIGHT     Num      8          Height in inches
+  3  NAME      Char      8          Student Name
+  4  SEX       Char      1          Gender
+  5  WEIGHT     Num      8          Weight in pounds
+
+-------------------------------------------------------------------------------
+

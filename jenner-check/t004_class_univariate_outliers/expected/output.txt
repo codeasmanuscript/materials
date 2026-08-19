@@ -1,0 +1,113 @@
+                                                The UNIVARIATE Procedure
+                                         Variable:  HEIGHT  (Height in inches)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       61.321053    Sum Observations         1165.100000
+Std Deviation               5.068594    Variance                   25.690643
+Skewness                   -0.119445    Kurtosis                   -0.690090
+Uncorrected SS          71907.590000    Corrected SS              462.431579
+Coeff Variation             8.265667    Std Error Mean              1.162815
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      61.321053  Std Deviation   5.068594
+Median    61.800000  Variance       25.690643
+Mode              .  Range          18.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      52.500000
+1%          52.500000
+5%          52.500000
+10%         53.000000
+25% Q1      57.000000
+50% Median  61.800000
+75% Q3      65.500000
+90%         68.000000
+95%         70.500000
+99%         70.500000
+100% Max    70.500000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+52.500000        18  65.500000         7
+53.000000         4  66.000000        19
+55.500000        16  67.200000        15
+55.800000         9  68.000000         5
+57.000000         8  70.500000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t    52.735    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  WEIGHT  (Weight in pounds)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       97.210526    Sum Observations         1847.000000
+Std Deviation              23.394750    Variance                  547.314327
+Skewness                    0.260882    Kurtosis                   -0.389933
+Uncorrected SS         189399.500000    Corrected SS             9851.657895
+Coeff Variation            24.066067    Std Error Mean              5.367124
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      97.210526  Std Deviation   23.394750
+Median    95.000000  Variance       547.314327
+Mode              .  Range           87.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       58.000000
+1%           58.000000
+5%           58.000000
+10%          62.500000
+25% Q1       78.000000
+50% Median   95.000000
+75% Q3      115.000000
+90%         130.000000
+95%         145.000000
+99%         145.000000
+100% Max    145.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+58.000000        18  115.000000         7
+62.500000         4  120.000000        19
+72.000000         9  128.000000        15
+75.000000        16  130.000000         5
+78.000000         8  145.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.11222    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+

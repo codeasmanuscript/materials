@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_class_residual_qqplot",
+  "source_file": "assumptions/SAScodeAssumptions-class.sas",
+  "source_blob_sha": "b5191154414151dd048c35f382d47fc1a5238c2d",
+  "source_commit": "9852f4e68c8967bb60c436bada9c225ccbec3cbe",
+  "notes": "PROC REG (residual/predicted output dataset) + PROC UNIVARIATE qqplot (section 2, Residual Distribution) verbatim from the workshop's class script, run against sashelp.class as originally written -- no edits needed."
+}

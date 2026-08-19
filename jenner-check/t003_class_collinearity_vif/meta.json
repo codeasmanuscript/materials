@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_class_collinearity_vif",
+  "source_file": "assumptions/SAScodeAssumptions-class.sas",
+  "source_blob_sha": "b5191154414151dd048c35f382d47fc1a5238c2d",
+  "source_commit": "9852f4e68c8967bb60c436bada9c225ccbec3cbe",
+  "notes": "PROC REG with VIF/TOL options (section 4, Collinearity) verbatim from the workshop's class script, run against sashelp.class as originally written -- no edits needed."
+}

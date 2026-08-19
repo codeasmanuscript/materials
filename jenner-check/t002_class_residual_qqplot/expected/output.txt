@@ -1,0 +1,93 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       453.27123    226.63562    395.86    <.0001
+Error                  16         9.16035      0.57252                    
+Corrected Total        18       462.43158                                 
+
+Root MSE           0.75665    R-Square            0.9802
+Dependent Mean      61.32105    Adj R-Sq            0.9777
+Coeff Var          1.23392
+
+                                Parameter Estimates                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------------  --------  --------  --------------  --------  --------
+Intercept  Intercept                1  37.97936         2.91930     13.01    <.0001
+WEIGHT     Weight in pounds         1   0.19323         0.02504      7.72    <.0001
+AGE        Age in years             1   0.34638         0.39041      0.89    0.3881
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  R  (Residual)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       -0.000000    Sum Observations           -0.000000
+Std Deviation               0.713378    Variance                    0.508908
+Skewness                    0.183734    Kurtosis                   -0.647479
+Uncorrected SS              9.160349    Corrected SS                9.160349
+Coeff Variation                    .    Std Error Mean              0.163660
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -0.000000  Std Deviation  0.713378
+Median    -0.016360  Variance       0.508908
+Mode              .  Range          2.475472
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -1.128231
+1%          -1.128231
+5%          -1.128231
+10%         -1.039884
+25% Q1      -0.640225
+50% Median  -0.016360
+75% Q3       0.449791
+90%          1.194629
+95%          1.347241
+99%          1.347241
+100% Max     1.347241
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-1.128231        16  0.449791         7
+-1.039884        11  0.682094         2
+-0.866469         4  0.739466        13
+-0.708586        15  1.194629        17
+-0.640225         3  1.347241        14
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.974696191  0.864823864
+Kolmogorov-Smirnov  0.078419913  0.999136856
+Anderson-Darling    0.141841945      0.15
+Cramer-von Mises    0.015923202  0.999632647
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M      -0.5    Pr >= |M|   1.0000
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+

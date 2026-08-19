@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_fish_perch_subset",
+  "source_file": "assumptions/SAScodeAssumptions-fish.sas",
+  "source_blob_sha": "5346ca57bcd5f9c9a436bb68185b6e14cf2f3834",
+  "source_commit": "9852f4e68c8967bb60c436bada9c225ccbec3cbe",
+  "notes": "PROC SGPLOT + PROC REG + PROC UNIVARIATE with the WHERE species='Perch' subset (final section, Perch-specific analyses) verbatim; sashelp.fish substituted with a small inline sample -- including enough Perch rows for the WHERE filter -- built to sashelp.fish's own documented schema, because the hosted Jenner sashelp library does not currently ship sashelp.fish (filed upstream as a compatibility gap). Script logic and options unmodified."
+}
